@@ -1,0 +1,12 @@
+{
+  "name": "chaincode-kopi",
+  "version": "1.0.0",
+  "description": "Chaincode penjualan lot green bean kopi (Hyperledger Fabric)",
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "fabric-chaincode-node start" },
+  "dependencies": {
+    "fabric-contract-api": "~2.5.8",
+    "fabric-shim": "~2.5.8"
+  }
+}
